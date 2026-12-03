@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+    <h1>Student Registration Form</h1>
+    <form>
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name"
+               required minlength="3" maxlength="30">
+        <br><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <br><br>
+        <label for="phone">Phone Number:</label>
+        <input type="text" id="phone" name="phone"
+               pattern="[0-9]{10}" required>
+        <br><br>
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password"
+               required minlength="8" maxlength="15">
+        <br><br>
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age"
+               min="17" max="30" required>
+        <br><br>
+        <label for="gender">Gender:</label>
+        <select id="gender" name="gender" required>
+            <option value="">Select Gender</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+        </select>
+        <br><br>
+        <label for="course">Course:</label>
+        <select id="course" name="course" required>
+            <option value="">Select Course</option>
+            <option>B.Tech CSE</option>
+            <option>B.Tech AI and ML</option>
+            <option>B.Tech Cyber Security</option>
+        </select>
+        <br><br>
+        <button type="submit">Register</button>
+        <button type="reset">Reset</button>
+    </form>
+</body>
+</html>

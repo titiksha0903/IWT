@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practical 1 - Client-Server and HTTP</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background-color: #f4f4f4; }
+        h1 { color: navy; text-align: center; }
+        .box { background: white; border: 1px solid #ccc; padding: 15px; margin-bottom: 15px; }
+        pre { background: #222; color: #0f0; padding: 10px; overflow-x: auto; }
+    </style>
+</head>
+<body>
+    <h1>Client-Server Architecture and HTTP</h1>
+
+    <div class="box">
+        <h2>Client-Server Architecture</h2>
+        <p><b>Client:</b> the browser (Chrome/Edge) that sends an HTTP request.</p>
+        <p><b>Server:</b> the computer that receives the request and sends back an HTTP response (HTML, CSS, JS, images).</p>
+        <p>Flow: Client sends Request &rarr; Server processes it &rarr; Server sends Response &rarr; Browser displays the page.</p>
+    </div>
+    <div class="box">
+        <h2>Example HTTP Request and Response</h2>
+        <pre>Request:
+GET / HTTP/1.1
+Host: example.com
+User-Agent: Mozilla/5.0
+Accept: text/html
+
+Response:
+HTTP/1.1 200 OK
+Content-Type: text/html; charset=UTF-8
+Content-Length: 1256</pre>
+    </div>
+
+    <div class="box">
+        <h2>Steps to observe using Developer Tools</h2>
+        <ol>
+            <li>Open this page in Google Chrome.</li>
+            <li>Press F12 to open Developer Tools.</li>
+            <li>Select the <b>Network</b> tab.</li>
+            <li>Reload the page with Ctrl + R.</li>
+            <li>Click the main document request.</li>
+            <li>In <b>Headers</b>, observe Request URL, Method, Status Code, Request and Response Headers.</li>
+            <li>In <b>Response</b>, view the data received from the server.</li>
+        </ol>
+    </div>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>CSS Effects</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background-color: lightyellow;
+        }
+        .box {
+            width: 150px;
+            height: 100px;
+            background-color: lightblue;
+            margin: 30px auto;
+            padding: 10px;
+            transition: transform 0.5s;
+        }
+        .box:hover {
+            transform: scale(1.2);
+        }
+        button {
+            padding: 10px 20px;
+            background-color: navy;
+            color: white;
+            border: none;
+            transition: background-color 0.5s;
+        }
+        button:hover {
+            background-color: green;
+        }
+        .animate {
+            width: 100px;
+            height: 100px;
+            background-color: orange;
+            margin: 30px auto;
+            animation: move 2s infinite alternate;
+        }
+        @keyframes move {
+            from {
+                transform: translateX(-50px);
+            }
+            to {
+                transform: translateX(50px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>CSS Transforms and Animations</h1>
+    <div class="box">
+        Hover Over Me
+    </div>
+    <button>Hover Button</button>
+    <div class="animate"></div>
+</body>
+</html>

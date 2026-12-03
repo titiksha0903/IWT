@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Pseudo Classes and Elements</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background-color: lightyellow;
+        }
+        button {
+            background-color: navy;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+        }
+        button:hover {
+            background-color: green;
+        }
+        p::before {
+            content: "Welcome! ";
+            color: blue;
+        }
+        p::after {
+            content: " Thank You!";
+            color: red;
+        }
+        a:hover {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <h1>CSS Pseudo Selectors</h1>
+    <p>Learn CSS pseudo-classes and pseudo-elements.</p>
+    <button>Click Me</button>
+    <br><br>
+    <a href="#">Visit College Website</a>
+</body>
+</html>

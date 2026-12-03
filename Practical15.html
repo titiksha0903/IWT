@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Responsive Webpage</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+        }
+        header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 2vh;
+        }
+        .content {
+            background-color: lightblue;
+            width: 80%;
+            margin: 20px auto;
+            padding: 2rem;
+            text-align: center;
+        }
+        h1 {
+            font-size: 5vw;
+        }
+        p {
+            font-size: 1.2rem;
+        }
+        @media screen and (max-width: 600px) {
+            .content {
+                width: 90%;
+                padding: 1rem;
+            }
+            h1 {
+                font-size: 8vw;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>ABC College</h1>
+    </header>
+    <div class="content">
+        <h2>Responsive Webpage</h2>
+        <p>
+            This webpage adjusts its layout
+            according to screen size.
+        </p>
+    </div>
+</body>
+</html>
