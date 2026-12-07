@@ -6,4 +6,4 @@ Practical files for Introduction to Web Technologies, Chitkara University.
 - Roll No: 2610990903
 - Group: 8, Sem 1, BE (CSE)
 
-Each practical is a separate file (Practical02.html, Practical03.html, ...).
+
