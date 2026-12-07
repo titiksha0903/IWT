@@ -1,0 +1,6 @@
+Practical 22 - Deploy a static website on GitHub Pages
+Create a public repository (e.g. IWT) and upload the website files (index.html, CSS, images). Note: GitHub Pages opens index.html by default, so rename Practical22.html to index.html (or keep it and open .../Practical22.html).
+Open the repository Settings and select Pages from the left menu.
+Under Build and deployment, set Source to Deploy from a branch.
+Choose branch main and folder / (root), then click Save.
+Wait 1-2 minutes. The site is live at https://your-username.github.io/IWT/.
